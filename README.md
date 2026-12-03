@@ -7,8 +7,7 @@ This repository collects computational chemistry examples in reactive molecular 
 | File or directory | Purpose |
 | --- | --- |
 | [`Burning_Methane.run`](Burning_Methane.run) | AMS run script with initial coordinates, molecular dynamics settings, and the ReaxFF force field selection. |
-| [`CuHe_NN_potential_Colab.ipynb`](CuHe_NN_potential_Colab.ipynb) | Google Colab notebook that fits neural-network potentials to a Cu⁺–He interaction energy curve from CCSD(T)/aug-cc-pVTZ data and compares them with Morse fits. |
-| [`data_gaussian/crown_ether_6c2/`](data_gaussian/crown_ether_6c2/) | Gaussian 16 input and output files for MP2/def2-TZVPP geometry optimizations and vibrational frequency calculations involving a crown ether and helium. |
+
 
 ## Methane combustion with ReaxFF
 
