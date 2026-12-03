@@ -1,4 +1,4 @@
-# MD-ML | Molecular Dynamics and Machine-Learned Potentials
+# Molecular Dynamics (MD) | combustion reaction --Burning Methane
 
 This repository collects computational chemistry examples in reactive molecular dynamics and quantum chemistry. The main walkthrough simulates the oxidation of methane in a periodic box using the ReaxFF engine in the Amsterdam Modeling Suite (AMS).
 
